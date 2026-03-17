@@ -1,3 +1,5 @@
+//google-chrome --remote-debugging-port=9223 --remote-allow-origins=* --user-data-dir="/home/YOUR_USER/.config/google-chrome/Default"
+
 const express = require('express');
 const puppeteer = require('puppeteer');
 const fs = require('fs');
